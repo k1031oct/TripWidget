@@ -1,0 +1,6 @@
+{
+  "name": "TripWidget Prototype",
+  "description": "Offline Android prototype verifying a real Jetpack Glance home-screen App Widget with manual stage switching and on-device dummy QR display.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,26 @@
+<resources>
+    <string name="app_name">TripWidget Prototype</string>
+    <string name="widget_description">登録済みの予定から次の行動・便名・時刻・搭乗口・QRを優先表示し、未登録時はサンプル行程を表示するウィジェット</string>
+    <string name="badge_dummy_sample">DUMMY / SAMPLE</string>
+    <string name="badge_local_real">LOCAL DATA</string>
+    <string name="section_stage_switcher">ステージ切替（サンプル確認用）</string>
+    <string name="section_next_needed">次に必要なもの</string>
+    <string name="section_stage_details">詳細情報</string>
+    <string name="section_dummy_qr">ダミーQR（端末内描画・読取不可）</string>
+    <string name="section_real_qr">保存済みQRコード（端末内再描画）</string>
+    <string name="section_widget_status">ホーム画面ウィジェット連携</string>
+    <string name="label_dummy_qr">DUMMY QR</string>
+    <string name="label_dummy_qr_note">検証用の架空パターンです（実在の予約・搭乗コードではありません）</string>
+    <string name="label_real_qr_note">取り込んだQRペイロードを端末内で再生成して表示しています</string>
+    <string name="button_refresh_widget">ウィジェット更新</string>
+    <string name="button_pin_widget">ホームに追加</string>
+    <string name="button_use_time_suggestion">時刻提案に戻す</string>
+    <string name="cd_dummy_qr">検証用のダミーQRパターン画像</string>
+    <string name="cd_real_qr">取り込んだ予定のQRコード画像</string>
+    <string name="cd_widget_sync_icon">ウィジェット同期アイコン</string>
+    <string name="import_section_title">予定を取り込む（4ステップ固定フロー）</string>
+    <string name="import_step_1">1. 入口を選ぶ</string>
+    <string name="import_step_2">2. 抽出結果を確認・修正</string>
+    <string name="import_step_3">3. 状態（種別）を決める</string>
+    <string name="import_step_4">4. 登録する</string>
+</resources>
